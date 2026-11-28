@@ -15,6 +15,10 @@
 
 Projeto desenvolvido pelo **G9-BR-Team-04** para o **Hackathon ONE G9 | Oracle + Alura**, com o objetivo de transformar conteúdos técnicos dispersos em conhecimento estruturado, pesquisável e reutilizável.
 
+## English overview
+
+TechMind is a team project from the Oracle Next Education G9 hackathon. It explores how data science, machine learning, and cloud computing can help organize scattered technical material into searchable, reusable knowledge.
+
 ---
 
 ## ❗ O problema
