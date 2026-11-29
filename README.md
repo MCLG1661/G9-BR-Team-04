@@ -3,7 +3,7 @@
 ![Squad Solutions](https://img.shields.io/badge/Squad%20Solutions-Esquadr%C3%A3o%20de%20Solu%C3%A7%C3%B5es-6C3EB8?style=flat)
 
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?logo=springboot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Machine%20Learning-3776AB?logo=python&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-Database-F80000?logo=oracle&logoColor=white)
 ![OCI](https://img.shields.io/badge/Oracle%20Cloud-OCI-F80000?logo=oracle&logoColor=white)
@@ -268,6 +268,7 @@ Configure as variáveis de ambiente necessárias para banco de dados e serviços
 Execute o backend :
 
 ```text
+cd backend
 ./mvnw spring-boot:run
 ```
 
@@ -327,7 +328,7 @@ Após o processamento, estudantes ou profissionais podem localizar conteúdos ar
 Exemplo:
 
 ```text
-GET /conteudo/categoria/Backend
+GET /conteudo/categoria?categoria=Backend
 ```
 
 O sistema retorna os conteúdos classificados naquela categoria, permitindo reutilizar o conhecimento já organizado.
