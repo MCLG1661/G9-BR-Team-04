@@ -1,15 +1,15 @@
 # 🧠 TechMind
-![Hackathon](https://img.shields.io/badge/Hackathon-ONE%20G9-7B2CBF)
-![Squad Solutions](https://img.shields.io/badge/Squad%20Solutions-Esquadr%C3%A3o%20de%20Solu%C3%A7%C3%B5es-6C3EB8?style=flat)
+![Hackathon](docs/badges/badge-493cf55ca95011b767c5.svg)
+![Squad Solutions](docs/badges/badge-bb5d92ed6e85550429fe.svg)
 
-![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Machine%20Learning-3776AB?logo=python&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-Database-F80000?logo=oracle&logoColor=white)
-![OCI](https://img.shields.io/badge/Oracle%20Cloud-OCI-F80000?logo=oracle&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis&logoColor=white)
-![REST API](https://img.shields.io/badge/API-REST-009688)
-![Tests](https://img.shields.io/badge/Tests-Automated-2EA44F)
+![Java](docs/badges/badge-0cfc387a39cf0169864f.svg)
+![Spring Boot](docs/badges/badge-096c6613f5380bf91759.svg)
+![Python](docs/badges/badge-401e2a91e984f285a995.svg)
+![Oracle](docs/badges/badge-bfdeda123bd44f2b38fb.svg)
+![OCI](docs/badges/badge-1fcc4576664fa5bce655.svg)
+![Redis](docs/badges/badge-ae4b62aaa648732766ba.svg)
+![REST API](docs/badges/badge-33a210bfc11108df40fb.svg)
+![Tests](docs/badges/badge-fd01d5bb43551712e2de.svg)
 
 *Organização inteligente de conteúdos técnicos com Ciência de Dados, Machine Learning e Cloud.*
 
